@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Viagem: portugual → espanha</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<main>
+
+  <!-- PASSO 0 -->
+  <div class="passo ativo" id="passo-0">
+  <img src="img/cenario-passo0.jfif" alt=" ">
+    <h1> Viagem de Portugal até a Espanha</h1>
+    <p>Você está em Lisboa e recebeu uma proposta de viajar até a Espanha. O que você faz?</p>
+    <button class="btn-proximo" data-proximo="1">Aceitar a viagem</button>
+    <button class="btn-proximo" data-proximo="2">Recusar e ficar em Lisboa</button>
+  </div>
+
+  <!-- PASSO 1 -->
+  <div class="passo" id="passo-1">
+  <img src="img/cenario-passo2.jpg" alt="descrição">
+    <h1> Início da viagem</h1>
+    <p>Você começa sua jornada saindo de Lisboa rumo ao sul da Europa.</p>
+    <button class="btn-proximo" data-proximo="3">Ir de avião</button>
+    <button class="btn-proximo" data-proximo="4">Ir de carro pela Europa</button>
+  </div>
+
+  <!-- PASSO 2 (final ruim) -->
+  <div class="passo" id="passo-2">
+    <h1> Fim da jornada</h1>
+    <p>Você decidiu ficar em Lisboa e perdeu a aventura na Espanha.</p>
+    <button class="btn-proximo" data-proximo="0">Recomeçar</button>
+  </div>
+
+  <!-- PASSO 3 -->
+  <div class="passo" id="passo-3">
+    <h1> Voo direto</h1>
+  <img src="img/cenario-passo3.jpg" alt="">  
+    <p>Você chega rapidamente à a espanha e la vê lugares incríveis.</p>
+    <button class="btn-proximo" data-proximo="5">Explorar museu do prado</button>
+    <button class="btn-proximo" data-proximo="6">Ir direto para o templo expiatorio</button>
+  </div>
+
+  <!-- PASSO 4 -->
+  <div class="passo" id="passo-4">
+  <img src="img/cenario-passo4.jpg" alt="">    
+    <h1> Viagem por estrada</h1>
+    <p>Você atravessa vários países até chegar ao norte da Espanha.</p>
+    <button class="btn-proximo" data-proximo="5">Chegar no templo expiatorio</button>
+  </div>
+
+  <!-- PASSO 5 -->
+  <div class="passo" id="passo-5">
+  <img src="img/cenario-passo5.jpg" alt="">  
+    <h1> museu do prado</h1>
+    <p> o museu do prado é um dos maiores e mais importantes da Espanha.</p>
+    <button class="btn-proximo" data-proximo="7">Continuar viagem</button>
+  </div>
+
+  <!-- PASSO 6 -->
+  <div class="passo" id="passo-6">
+  <img src="img/cenario-passo6.jpg" alt="">  
+    <h1> templo expiatorio</h1>
+    <p>Você chega nos templos expiratorios e vê paisagens incríveis.</p>
+    <button class="btn-proximo" data-proximo="7">Seguir para final</button>
+  </div>
+
+  <!-- PASSO 7 (FINAL BOM) -->
+  <div class="passo" id="passo-7">
+    <h1> Final da viagem</h1>
+    <p>Você viveu uma aventura incrível de Lisboa até a Espanha!</p>
+    <button class="btn-proximo" data-proximo="0">Jogar novamente</button>
+  </div>
+
+</main>
+
+<script src="script.js"></script>
+</body>
+</html>
